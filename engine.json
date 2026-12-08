@@ -1,0 +1,24 @@
+{
+  "$comment": "The engine release these bindings carry. `pnpm engine` downloads it, verifies the manifest's signature against engine-signing.pub and every digest against both the manifest and this file, and unpacks it into engine/. `RIPPLE_ENGINE_TREE=<a ripple_effect checkout> pnpm engine` takes the components that checkout built instead, unverified, to play an unreleased engine.",
+  "engine": "1.6.1",
+  "contract": "1.6",
+  "keyId": "0f6fb4654dbef4b7",
+  "urls": [
+    "https://ripplefx.app/go/engine/{tag}/{file}",
+    "https://github.com/ConnectingTheDots-DCWK/ripple_engine_releases/releases/download/{tag}/{file}"
+  ],
+  "archives": {
+    "python": {
+      "file": "ripple-engine-1.6.1-wasm32-component.tar.gz",
+      "sha256": "aaef06ebbf8640a050157f8a812ef617d8379bf8a136f723e871a04aa82a0a2a"
+    },
+    "no-python": {
+      "file": "ripple-engine-1.6.1-no-python-wasm32-component.tar.gz",
+      "sha256": "51339edca66722ac03d63ecab2a5262b24426424e9bf2f257fee4cefa027a320"
+    },
+    "conformance": {
+      "file": "ripple-conformance-1.6.1.tar.gz",
+      "sha256": "6d56adc7622d11bb51dabce0c968a58e6fed74c55d0755feb2b95c398075e653"
+    }
+  }
+}
