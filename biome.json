@@ -3,10 +3,15 @@
   "files": {
     "includes": [
       "**",
-      "!**/generated",
-      "!**/dist",
-      "!engine",
       "!**/node_modules",
+      "!**/dist",
+      "!**/build",
+      "!**/generated",
+      "!**/*.md",
+      "!**/*.astro",
+      "!**/*.mdx",
+      "!pnpm-lock.yaml",
+      "!engine",
       "!**/test/browser/out",
       "!**/ENGINE-NOTICE"
     ]
