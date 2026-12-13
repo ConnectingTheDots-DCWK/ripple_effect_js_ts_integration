@@ -8,12 +8,12 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "engine": "node scripts/engine.ts",
+    "engine": "node tool/engine.ts",
     "build": "pnpm -r run build",
     "typecheck": "pnpm -r run typecheck",
     "test": "pnpm -r run test",
     "lint": "biome check .",
-    "check": "pnpm lint && pnpm typecheck && pnpm test"
+    "check": "bash tool/check.sh"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",

@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "name": "Biome, the typecheck and the Node suites (tool/check.sh)",
+      "paths": [
+        "packages/**",
+        "examples/**",
+        "tool/**",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "tsconfig*.json",
+        "biome.json",
+        "engine.json"
+      ],
+      "run": ["bash", "tool/hook.sh", "bash", "tool/check.sh"]
+    }
+  ]
+}

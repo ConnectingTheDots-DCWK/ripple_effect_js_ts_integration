@@ -38,7 +38,7 @@
   ],
   "sideEffects": false,
   "scripts": {
-    "generate": "node scripts/transpile.ts",
+    "generate": "node tool/transpile.ts",
     "build": "pnpm generate && tsc -p tsconfig.build.json",
     "typecheck": "pnpm generate && tsc -p tsconfig.json && tsc -p tsconfig.build.json",
     "test": "pnpm generate && vitest run",
